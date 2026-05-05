@@ -1,1 +1,2 @@
 anthropic>=0.50.0
+elevenlabs>=1.0.0
